@@ -70,7 +70,7 @@ with st.sidebar:
         st.rerun()
 
 st.title("Customer Support AI Assistant")
-st.caption("Powered by LangGraph | FastMCP | Ollama | Llama 3.2")
+st.caption("Powered by LangGraph | FastMCP | Ollama | Qwen2.5:7B")
 st.markdown("---")
 
 for msg in st.session_state.messages:
